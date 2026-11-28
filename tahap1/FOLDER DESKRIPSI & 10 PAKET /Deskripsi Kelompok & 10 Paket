@@ -1,4 +1,6 @@
-  Proyek ini membangun ISO Linux kustom bernama ARKANODE Linux Server yang bertema server web/file dan berbasis Ubuntu 24.04 LTS. 
+DESKRIPSI KELOMPOK
+
+Proyek ini membangun ISO Linux kustom bernama ARKANODE Linux Server yang bertema server web/file dan berbasis Ubuntu 24.04 LTS. 
 ISO dibuat dengan Cubic melalui beberapa penyesuaian: penghapusan paket yang tidak dibutuhkan server, pemasangan paket yang 
 relevan untuk layanan web dan berbagi berkas (seperti nginx, Samba, vsftpd, SSH, dan ufw), serta pengaturan desktop environment
 ringan XFCE. Distro ini juga diberi identitas sendiri melalui nama, logo, dan wallpaper (branding).
