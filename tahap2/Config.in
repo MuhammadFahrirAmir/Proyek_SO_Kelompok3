@@ -1,0 +1,2 @@
+source "$BR2_EXTERNAL_ARKANODE_EXT_PATH/package/arkanode-ringlog/Config.in"
+source "$BR2_EXTERNAL_ARKANODE_EXT_PATH/package/arkanode-ringtest/Config.in"

@@ -1,0 +1,13 @@
+buildroot-out/
+arkanode-out/
+*.iso
+*.img
+*.ext2
+*.ext4
+*.tar.gz
+*.tar.xz
+*.log
+*.swp
+*~
+.DS_Store
+__pycache__/
