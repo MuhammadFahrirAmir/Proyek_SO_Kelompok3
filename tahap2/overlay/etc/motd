@@ -1,0 +1,7 @@
+Selamat datang di Arkanode (Kelompok 3 (IK25B)) | Token: Kelompok3-IK25B-003
+Perintah cepat:
+  cekweb   -> uji HTTP nginx lokal
+  ceksmb   -> uji daftar share Samba lokal
+  ceklog   -> baca /dev/arkanode
+  ujilog   -> jalankan program uji arkanode-ringtest
+  cekport  -> lihat port TCP/UDP terbuka

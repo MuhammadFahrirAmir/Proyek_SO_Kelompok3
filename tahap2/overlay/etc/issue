@@ -1,0 +1,9 @@
+
+============================================================
+   Arkanode  |  Server Web & File Ringan (ARM64 + systemd)
+   Kelompok : Kelompok 3 (IK25B)
+   Token    : Kelompok3-IK25B-003
+   Layanan  : HTTP (:80 nginx) | SMB (:445 samba4)
+   Driver   : /dev/arkanode (B3 Ring Buffer Log)
+============================================================
+
