@@ -1,0 +1,12 @@
+[Unit]
+Description=Arkanode Nginx Web Server
+After=network.target
+
+[Service]
+Type=simple
+ExecStart=/usr/sbin/nginx -g "daemon off;" -c /etc/nginx/nginx.conf
+ExecReload=/usr/sbin/nginx -s reload -c /etc/nginx/nginx.conf
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

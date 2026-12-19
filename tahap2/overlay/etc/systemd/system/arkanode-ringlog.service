@@ -1,0 +1,13 @@
+[Unit]
+Description=Load Arkanode B3 Ring Buffer Character Device Module
+After=systemd-udevd.service local-fs.target
+Before=arkanode-boot.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/bin/arkanode-ringlog-ctl.sh start 4096
+ExecStop=/usr/local/bin/arkanode-ringlog-ctl.sh stop
+
+[Install]
+WantedBy=multi-user.target

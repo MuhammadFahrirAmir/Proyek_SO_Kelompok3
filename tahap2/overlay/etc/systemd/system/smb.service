@@ -1,0 +1,12 @@
+[Unit]
+Description=Arkanode Samba4 SMB File Server
+After=network.target
+
+[Service]
+Type=simple
+ExecStartPre=/bin/mkdir -p /run/samba /var/lib/samba/private /var/cache/samba /var/log/samba
+ExecStart=/usr/sbin/smbd --foreground --no-process-group -s /etc/samba/smb.conf
+Restart=on-failure
+
+[Install]
+WantedBy=multi-user.target

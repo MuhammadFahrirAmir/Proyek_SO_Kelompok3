@@ -1,0 +1,12 @@
+[Unit]
+Description=Arkanode Boot Status & Initial Ring Buffer Log Entry
+After=arkanode-ringlog.service nginx.service smb.service
+Wants=arkanode-ringlog.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+ExecStart=/usr/local/bin/arkanode-boot-log.sh
+
+[Install]
+WantedBy=multi-user.target

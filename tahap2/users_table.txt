@@ -1,0 +1,1 @@
+arkadmin -1 arkadmin -1 =arkanode123 /srv/share /bin/sh - Arkanode Non-Root Admin

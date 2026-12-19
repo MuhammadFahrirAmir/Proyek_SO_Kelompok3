@@ -1,0 +1,1 @@
+KERNEL=="arkanode", MODE="0666"
