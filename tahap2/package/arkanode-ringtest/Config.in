@@ -1,0 +1,5 @@
+config BR2_PACKAGE_ARKANODE_RINGTEST
+	bool "arkanode-ringtest (program uji user-space B3 arkanode-ringlog)"
+	help
+	  Program uji C user-space untuk memverifikasi open, read, write,
+	  release, token wajib, dan perilaku wrap-around ring buffer.
