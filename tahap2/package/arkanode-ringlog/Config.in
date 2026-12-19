@@ -1,0 +1,6 @@
+config BR2_PACKAGE_ARKANODE_RINGLOG
+	bool "arkanode-ringlog (B3 character device ring buffer log)"
+	depends on BR2_LINUX_KERNEL
+	help
+	  Modul kernel B3 berupa character device driver ring buffer log
+	  (/dev/arkanode) yang mendukung open, read, write, dan release.
