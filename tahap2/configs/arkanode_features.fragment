@@ -1,0 +1,44 @@
+# Toolchain glibc wajib untuk init systemd dan samba4
+BR2_TOOLCHAIN_BUILDROOT_GLIBC=y
+BR2_TOOLCHAIN_BUILDROOT_WCHAR=y
+BR2_TOOLCHAIN_BUILDROOT_CXX=y
+BR2_ENABLE_LOCALE=y
+BR2_USE_WCHAR=y
+BR2_INSTALL_LIBSTDCPP=y
+
+# Sistem init systemd + merged /usr
+BR2_ROOTFS_MERGED_USR=y
+BR2_INIT_SYSTEMD=y
+BR2_PACKAGE_SYSTEMD=y
+BR2_PACKAGE_SYSTEMD_NETWORKD=y
+BR2_PACKAGE_SYSTEMD_RESOLVED=y
+# BR2_PACKAGE_SYSTEMD_JOURNAL_GATEWAY is not set
+
+# Fragment kernel minimal di atas qemu_aarch64_virt_defconfig
+BR2_LINUX_KERNEL_CONFIG_FRAGMENT_FILES="$(BR2_EXTERNAL_ARKANODE_EXT_PATH)/configs/linux-arkanode.fragment"
+
+# Identitas dasar, console serial, overlay, user table, dan post-build script
+BR2_TARGET_GENERIC_HOSTNAME="arkanode"
+BR2_TARGET_GENERIC_ISSUE="Arkanode | Server Web/File Ringan (ARM64 + systemd)"
+BR2_TARGET_GENERIC_GETTY=y
+BR2_TARGET_GENERIC_GETTY_PORT="ttyAMA0"
+BR2_TARGET_GENERIC_ROOT_PASSWD="root"
+BR2_ROOTFS_OVERLAY="$(BR2_EXTERNAL_ARKANODE_EXT_PATH)/overlay"
+BR2_ROOTFS_USERS_TABLES="$(BR2_EXTERNAL_ARKANODE_EXT_PATH)/users_table.txt"
+BR2_ROOTFS_POST_BUILD_SCRIPT="$(BR2_EXTERNAL_ARKANODE_EXT_PATH)/post-build.sh"
+
+# Root filesystem ext4 512M agar cukup untuk glibc + systemd + nginx + samba4
+BR2_TARGET_ROOTFS_EXT2=y
+BR2_TARGET_ROOTFS_EXT2_4=y
+BR2_TARGET_ROOTFS_EXT2_SIZE="512M"
+
+# Paket kunci user-space (>= 3 paket relevan)
+BR2_PACKAGE_NGINX=y
+BR2_PACKAGE_NGINX_HTTP=y
+BR2_PACKAGE_SAMBA4=y
+BR2_PACKAGE_CURL=y
+BR2_PACKAGE_IPROUTE2=y
+
+# Paket kustom B3 (modul kernel ring buffer + program uji user-space)
+BR2_PACKAGE_ARKANODE_RINGLOG=y
+BR2_PACKAGE_ARKANODE_RINGTEST=y
