@@ -11,7 +11,7 @@ case "$ACTION" in
             exit 0
         fi
         KO=""
-        for f in /lib/modules/*/extra/arkanode_ringlog.ko; do
+        for f in /lib/modules/*/updates/arkanode_ringlog.ko /lib/modules/*/extra/arkanode_ringlog.ko; do
             if [ -f "$f" ]; then
                 KO="$f"
                 break
